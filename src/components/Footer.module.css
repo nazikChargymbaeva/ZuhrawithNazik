@@ -1,0 +1,12 @@
+
+.verh{
+    display: flex;
+    gap: 20px;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 12px;
+    text-align: center;
+}
+.block3{
+    font-size: 20px;
+}
