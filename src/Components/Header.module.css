@@ -1,0 +1,12 @@
+.header{
+    display: flex;
+    justify-content: space-around;
+}
+.logo{
+    display: flex;
+}
+ul{
+    display: flex;
+   gap: 30px;
+   list-style: none;
+}

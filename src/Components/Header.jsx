@@ -1,8 +1,9 @@
 import React from 'react'
 import styles from "./Header.module.css"
+import image from "../assets/111536424.png"
 function Header() {
   return (
-    <div><div className={styles.logo}>
+    <div className={styles.header}><div className={styles.logo}>
         <img src={image}alt="" />
         <h1>Worktap</h1>
     </div>
